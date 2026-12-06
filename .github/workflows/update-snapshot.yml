@@ -38,12 +38,12 @@ jobs:
         id: commit
         env:
           GIT_AUTHOR_NAME: lingyicute
-          GIT_AUTHOR_EMAIL: lingyicute@users.noreply.github.com
+          GIT_AUTHOR_EMAIL: xlyxinglinyi@gmail.com
           GIT_COMMITTER_NAME: lingyicute
-          GIT_COMMITTER_EMAIL: lingyicute@users.noreply.github.com
+          GIT_COMMITTER_EMAIL: xlyxinglinyi@gmail.com
         run: |
           git config user.name "lingyicute"
-          git config user.email "lingyicute@users.noreply.github.com"
+          git config user.email "xlyxinglinyi@gmail.com"
           if git diff --quiet -- index.html; then
             echo "No snapshot changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
