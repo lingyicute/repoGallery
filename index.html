@@ -405,17 +405,122 @@ function seedFromImage(url, timeoutMs = 3000) {
 /* ================================================================
    4 · 内置快照(GitHub 数据兜底)
 ================================================================ */
-/* 2026-12-10 更新 */
+/* 2026-12-11 更新 */
 const USER = {
   "login": "lingyicute",
   "avatar_url": "https://avatars.githubusercontent.com/u/160479206?v=4",
   "html_url": "https://github.com/lingyicute",
   "followers": 31,
   "following": 3,
-  "public_repos": 231,
+  "public_repos": 230,
   "created_at": "2024-02-19T09:32:19Z"
 };
 const SNAP = [
+  {
+    "id": 1381061146,
+    "name": "worker-cron",
+    "description": "My cron job infrastructure",
+    "pushed_at": "2026-12-11T07:42:32Z",
+    "created_at": "2026-09-22T07:38:56Z",
+    "stars": 6,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "JavaScript",
+    "topics": [],
+    "homepage": "",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": 929393365,
+    "name": "repoPackage",
+    "description": "A collection of all my open-source repositories, used for mirror backups.",
+    "pushed_at": "2026-12-10T15:43:09Z",
+    "created_at": "2025-02-08T12:54:19Z",
+    "stars": 18,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "",
+    "license": null
+  },
+  {
+    "id": 881191350,
+    "name": "YiBonbon",
+    "description": "H5 Candy-hunting Puzzle",
+    "pushed_at": "2026-12-10T15:42:20Z",
+    "created_at": "2024-10-31T04:18:44Z",
+    "stars": 15,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "bb.92li.uk",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": 1406900014,
+    "name": "GamesArcade",
+    "description": "lingyicute's Games Arcade",
+    "pushed_at": "2026-12-10T14:03:37Z",
+    "created_at": "2026-10-06T07:39:19Z",
+    "stars": 6,
+    "forks": 1,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "https://games.92li.uk",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": 1469792836,
+    "name": "YiSchulte",
+    "description": "H5 Schulte Table",
+    "pushed_at": "2026-12-10T11:14:50Z",
+    "created_at": "2026-11-24T07:17:01Z",
+    "stars": 3,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "schulte.92li.uk",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": 1366217646,
+    "name": "MusicDatabase",
+    "description": "QQ & Netease Music Archive",
+    "pushed_at": "2026-12-10T08:35:15Z",
+    "created_at": "2026-09-11T13:53:15Z",
+    "stars": 8,
+    "forks": 1,
+    "fork": false,
+    "archived": false,
+    "language": "Python",
+    "topics": [],
+    "homepage": "",
+    "license": null
+  },
+  {
+    "id": 865971007,
+    "name": "repoGallery",
+    "description": "My Open Source Repo Gallery",
+    "pushed_at": "2026-12-10T05:59:54Z",
+    "created_at": "2024-10-01T12:34:12Z",
+    "stars": 16,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "opensource.92li.uk",
+    "license": "AGPL-3.0"
+  },
   {
     "id": 928187466,
     "name": "YiDrop",
@@ -432,57 +537,12 @@ const SNAP = [
     "license": "Apache-2.0"
   },
   {
-    "id": 1381061146,
-    "name": "worker-cron",
-    "description": "My cron job infrastructure",
-    "pushed_at": "2026-12-10T05:42:33Z",
-    "created_at": "2026-09-22T07:38:56Z",
-    "stars": 6,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "language": "JavaScript",
-    "topics": [],
-    "homepage": "",
-    "license": "AGPL-3.0"
-  },
-  {
-    "id": 929393365,
-    "name": "repoPackage",
-    "description": "A collection of all my open-source repositories, used for mirror backups.",
-    "pushed_at": "2026-12-09T15:43:32Z",
-    "created_at": "2025-02-08T12:54:19Z",
-    "stars": 18,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "language": "HTML",
-    "topics": [],
-    "homepage": "",
-    "license": null
-  },
-  {
-    "id": 1406900014,
-    "name": "GamesArcade",
-    "description": "lingyicute's Games Arcade",
-    "pushed_at": "2026-12-09T15:34:22Z",
-    "created_at": "2026-10-06T07:39:19Z",
-    "stars": 6,
-    "forks": 1,
-    "fork": false,
-    "archived": false,
-    "language": "HTML",
-    "topics": [],
-    "homepage": "https://games.92li.uk",
-    "license": "AGPL-3.0"
-  },
-  {
     "id": 1360165342,
     "name": "YiSoko",
     "description": "H5 Sokoban",
     "pushed_at": "2026-12-09T14:51:03Z",
     "created_at": "2026-09-07T11:50:01Z",
-    "stars": 5,
+    "stars": 6,
     "forks": 0,
     "fork": false,
     "archived": false,
@@ -512,7 +572,7 @@ const SNAP = [
     "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
     "pushed_at": "2026-12-09T05:13:42Z",
     "created_at": "2026-12-02T14:19:29Z",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "fork": true,
     "archived": false,
@@ -537,21 +597,6 @@ const SNAP = [
     "license": "MIT"
   },
   {
-    "id": 1366217646,
-    "name": "MusicDatabase",
-    "description": "QQ & Netease Music Archive",
-    "pushed_at": "2026-12-09T04:19:43Z",
-    "created_at": "2026-09-11T13:53:15Z",
-    "stars": 8,
-    "forks": 1,
-    "fork": false,
-    "archived": false,
-    "language": "Python",
-    "topics": [],
-    "homepage": "",
-    "license": null
-  },
-  {
     "id": 1361284048,
     "name": "ios-reference",
     "description": "Apple 移动设备 GeekBench 分数与系统生命周期全览",
@@ -564,21 +609,6 @@ const SNAP = [
     "language": "HTML",
     "topics": [],
     "homepage": "https://ios.92li.uk/",
-    "license": "AGPL-3.0"
-  },
-  {
-    "id": 865971007,
-    "name": "repoGallery",
-    "description": "My Open Source Repo Gallery",
-    "pushed_at": "2026-12-09T01:30:37Z",
-    "created_at": "2024-10-01T12:34:12Z",
-    "stars": 16,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "language": "HTML",
-    "topics": [],
-    "homepage": "opensource.92li.uk",
     "license": "AGPL-3.0"
   },
   {
@@ -602,7 +632,7 @@ const SNAP = [
     "description": "H5 Lights Out",
     "pushed_at": "2026-12-08T15:45:27Z",
     "created_at": "2026-11-24T12:08:29Z",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "fork": false,
     "archived": false,
@@ -920,21 +950,6 @@ const SNAP = [
     "language": "Java",
     "topics": [],
     "homepage": "",
-    "license": "Apache-2.0"
-  },
-  {
-    "id": 1475594429,
-    "name": "dubbo",
-    "description": "The java implementation of Apache Dubbo. An RPC and microservice framework.",
-    "pushed_at": "2026-12-05T14:05:53Z",
-    "created_at": "2026-11-28T13:13:56Z",
-    "stars": 0,
-    "forks": 0,
-    "fork": true,
-    "archived": false,
-    "language": "Java",
-    "topics": [],
-    "homepage": "https://dubbo.apache.org/",
     "license": "Apache-2.0"
   },
   {
@@ -2381,21 +2396,6 @@ const SNAP = [
     "license": "NOASSERTION"
   },
   {
-    "id": 1469792836,
-    "name": "Magisk",
-    "description": "The Magic Mask for Android",
-    "pushed_at": "2026-11-24T07:18:47Z",
-    "created_at": "2026-11-24T07:17:01Z",
-    "stars": 1,
-    "forks": 0,
-    "fork": true,
-    "archived": false,
-    "language": "Kotlin",
-    "topics": [],
-    "homepage": "",
-    "license": "GPL-3.0"
-  },
-  {
     "id": 1407515087,
     "name": "YiMoku",
     "description": "H5 Gomoku with an AI I Built from Scratch",
@@ -3546,21 +3546,6 @@ const SNAP = [
     "license": null
   },
   {
-    "id": 881191350,
-    "name": "DEPRECATED",
-    "description": null,
-    "pushed_at": "2026-11-19T12:12:02Z",
-    "created_at": "2024-10-31T04:18:44Z",
-    "stars": 14,
-    "forks": 0,
-    "fork": true,
-    "archived": false,
-    "language": null,
-    "topics": [],
-    "homepage": "",
-    "license": null
-  },
-  {
     "id": 875098726,
     "name": "TODO5",
     "description": null,
@@ -4554,10 +4539,10 @@ function renderSourceChip() {
   const key = DATA.source + ':' + DATA.repos.length;
   if (key === lastSourceKey) return;
   lastSourceKey = key;
-  const m = { live: ['实时数据', 'ter-c', 'radio'], mirror: ['镜像 + 快照', 'sec-c', 'cloudoff'], snapshot: ['快照 12-10', 'err-c', 'database'] }[DATA.source];
+  const m = { live: ['实时数据', 'ter-c', 'radio'], mirror: ['镜像 + 快照', 'sec-c', 'cloudoff'], snapshot: ['快照 12-11', 'err-c', 'database'] }[DATA.source];
   const c = $('#srcChip');
   c.className = 'src-chip ' + m[1];
-  c.title = DATA.source === 'mirror' ? '镜像计数；用户资料和已知仓库元数据来自 2026-12-10 快照，新增仓库类型未知' : DATA.source === 'snapshot' ? '离线快照：2026-12-10，非实时数据' : 'GitHub API 数据';
+  c.title = DATA.source === 'mirror' ? '镜像计数；用户资料和已知仓库元数据来自 2026-12-11 快照，新增仓库类型未知' : DATA.source === 'snapshot' ? '离线快照：2026-12-11，非实时数据' : 'GitHub API 数据';
   c.innerHTML = ic(m[2], 14) + ' ' + m[0] + ' <span class="n">· ' + DATA.repos.length + '</span>';
 }
 
