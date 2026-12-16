@@ -405,7 +405,7 @@ function seedFromImage(url, timeoutMs = 3000) {
 /* ================================================================
    4 · 内置快照(GitHub 数据兜底)
 ================================================================ */
-/* 2026-12-15 更新 */
+/* 2026-12-16 更新 */
 const USER = {
   "login": "lingyicute",
   "avatar_url": "https://avatars.githubusercontent.com/u/160479206?v=4",
@@ -420,7 +420,7 @@ const SNAP = [
     "id": 1381061146,
     "name": "worker-cron",
     "description": "My cron job infrastructure",
-    "pushed_at": "2026-12-15T12:14:10Z",
+    "pushed_at": "2026-12-16T07:14:10Z",
     "created_at": "2026-09-22T07:38:56Z",
     "stars": 7,
     "forks": 0,
@@ -432,10 +432,40 @@ const SNAP = [
     "license": "AGPL-3.0"
   },
   {
+    "id": 1014745894,
+    "name": "Go-TCP-Proxy",
+    "description": "A TCP Proxy written in Go.",
+    "pushed_at": "2026-12-15T21:43:16Z",
+    "created_at": "2025-07-06T10:34:26Z",
+    "stars": 11,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "gtp.92li.uk",
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": 1366217646,
+    "name": "MusicDatabase",
+    "description": "QQ & Netease Music Archive",
+    "pushed_at": "2026-12-15T14:49:37Z",
+    "created_at": "2026-09-11T13:53:15Z",
+    "stars": 9,
+    "forks": 1,
+    "fork": false,
+    "archived": false,
+    "language": "Python",
+    "topics": [],
+    "homepage": "",
+    "license": null
+  },
+  {
     "id": 929393365,
     "name": "repoPackage",
     "description": "A collection of all my open-source repositories, used for mirror backups.",
-    "pushed_at": "2026-12-15T10:14:54Z",
+    "pushed_at": "2026-12-15T12:43:36Z",
     "created_at": "2025-02-08T12:54:19Z",
     "stars": 20,
     "forks": 0,
@@ -445,6 +475,21 @@ const SNAP = [
     "topics": [],
     "homepage": "",
     "license": null
+  },
+  {
+    "id": 865971007,
+    "name": "repoGallery",
+    "description": "My Open Source Repo Gallery",
+    "pushed_at": "2026-12-15T12:19:01Z",
+    "created_at": "2024-10-01T12:34:12Z",
+    "stars": 17,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "language": "HTML",
+    "topics": [],
+    "homepage": "opensource.92li.uk",
+    "license": "AGPL-3.0"
   },
   {
     "id": 1406900014,
@@ -467,7 +512,7 @@ const SNAP = [
     "description": "H5 slicing game",
     "pushed_at": "2026-12-15T09:21:41Z",
     "created_at": "2026-12-15T07:39:58Z",
-    "stars": 1,
+    "stars": 3,
     "forks": 0,
     "fork": false,
     "archived": false,
@@ -530,21 +575,6 @@ const SNAP = [
     "license": "AGPL-3.0"
   },
   {
-    "id": 1366217646,
-    "name": "MusicDatabase",
-    "description": "QQ & Netease Music Archive",
-    "pushed_at": "2026-12-14T10:52:07Z",
-    "created_at": "2026-09-11T13:53:15Z",
-    "stars": 9,
-    "forks": 1,
-    "fork": false,
-    "archived": false,
-    "language": "Python",
-    "topics": [],
-    "homepage": "",
-    "license": null
-  },
-  {
     "id": 1493966783,
     "name": "Bookshelf",
     "description": "书架",
@@ -588,21 +618,6 @@ const SNAP = [
     "topics": [],
     "homepage": "https://drop.92li.uk",
     "license": "Apache-2.0"
-  },
-  {
-    "id": 865971007,
-    "name": "repoGallery",
-    "description": "My Open Source Repo Gallery",
-    "pushed_at": "2026-12-14T05:58:25Z",
-    "created_at": "2024-10-01T12:34:12Z",
-    "stars": 17,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "language": "HTML",
-    "topics": [],
-    "homepage": "opensource.92li.uk",
-    "license": "AGPL-3.0"
   },
   {
     "id": 881191350,
@@ -2440,7 +2455,7 @@ const SNAP = [
     "pushed_at": "2026-11-26T04:14:12Z",
     "created_at": "2025-03-09T02:38:22Z",
     "stars": 19,
-    "forks": 0,
+    "forks": 1,
     "fork": false,
     "archived": false,
     "language": "JavaScript",
@@ -2492,21 +2507,6 @@ const SNAP = [
     "topics": [],
     "homepage": null,
     "license": null
-  },
-  {
-    "id": 1014745894,
-    "name": "Go-TCP-Proxy",
-    "description": "A TCP Proxy written in Go.",
-    "pushed_at": "2026-11-24T21:44:23Z",
-    "created_at": "2025-07-06T10:34:26Z",
-    "stars": 11,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "language": "HTML",
-    "topics": [],
-    "homepage": "gtp.92li.uk",
-    "license": "AGPL-3.0"
   },
   {
     "id": 1418293511,
@@ -4607,10 +4607,10 @@ function renderSourceChip() {
   const key = DATA.source + ':' + DATA.repos.length;
   if (key === lastSourceKey) return;
   lastSourceKey = key;
-  const m = { live: ['实时数据', 'ter-c', 'radio'], mirror: ['镜像 + 快照', 'sec-c', 'cloudoff'], snapshot: ['快照 12-15', 'err-c', 'database'] }[DATA.source];
+  const m = { live: ['实时数据', 'ter-c', 'radio'], mirror: ['镜像 + 快照', 'sec-c', 'cloudoff'], snapshot: ['快照 12-16', 'err-c', 'database'] }[DATA.source];
   const c = $('#srcChip');
   c.className = 'src-chip ' + m[1];
-  c.title = DATA.source === 'mirror' ? '镜像计数；用户资料和已知仓库元数据来自 2026-12-15 快照，新增仓库类型未知' : DATA.source === 'snapshot' ? '离线快照：2026-12-15，非实时数据' : 'GitHub API 数据';
+  c.title = DATA.source === 'mirror' ? '镜像计数；用户资料和已知仓库元数据来自 2026-12-16 快照，新增仓库类型未知' : DATA.source === 'snapshot' ? '离线快照：2026-12-16，非实时数据' : 'GitHub API 数据';
   c.innerHTML = ic(m[2], 14) + ' ' + m[0] + ' <span class="n">· ' + DATA.repos.length + '</span>';
 }
 
